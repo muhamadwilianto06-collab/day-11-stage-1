@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  color: rgb(6, 26, 82);
+}
+#batch {
+  font-size: larger;
+  font-weight: 900;
+}
+
+.button {
+  color: brown;
+}
+button :hover {
+  cursor: pointer;
+}
