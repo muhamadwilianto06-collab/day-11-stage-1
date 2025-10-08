@@ -72,6 +72,8 @@ function handlecontact(req, res) {
 
   account.push(account);
   console.log(account);
+
+  res.redirect("/");
 }
 
 function portofoliodetail(req, res) {
